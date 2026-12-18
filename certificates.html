@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Сертификаты и документы — Лидер Юг</title>
+  <meta name="description" content="Информация о документах на строительные материалы. Уточнение сертификатов, деклараций и паспортов качества для выбранной продукции.">
+  <link rel="icon" href="assets/favicon.svg">
+  <link rel="stylesheet" href="styles.css">
+  <script src="cart-model.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#content">К содержанию</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Лидер Юг — на главную">
+        <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true"><path d="M3 28 17 9l8 11-6 8-3-5-7 10Z M22 3l16 22-6 8L17 12Z" fill="currentColor"/></svg>
+        <span class="brand-name">ЛИДЕР ЮГ<span class="brand-note">Строительные материалы</span></span>
+      </a>
+      <nav class="main-nav" id="main-nav" aria-label="Основная навигация"><a href="catalog.html">Каталог</a><a href="about.html">О компании</a><a href="index.html#process">Как заказать</a><a class="mobile-list-link" href="cart.html">Корзина <span data-cart-count>0</span></a></nav>
+      <a class="header-cta header-cart" href="cart.html" aria-label="Корзина"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h2l2.5 11h11l2-8H6M9 20h.01M18 20h.01"/><circle cx="9" cy="20" r="1"/><circle cx="18" cy="20" r="1"/></svg><span class="cart-link-label">Корзина</span><span class="cart-badge" data-cart-count>0</span></a>
+      <button class="menu-toggle" type="button" aria-label="Открыть меню" aria-controls="main-nav" aria-expanded="false"><span></span><span></span></button>
+    </div>
+  </header>
+  <main id="content">
+    <section class="page-hero">
+      <div class="container page-hero-grid" data-reveal>
+        <div><p class="section-kicker">Документы на материалы</p><h1>Внимание<br>к каждой детали.</h1></div>
+        <p>Документы относятся к конкретному материалу, производителю и партии. Укажите нужную продукцию в примечании к заказу, чтобы уточнить наличие сертификата, декларации или паспорта качества.</p>
+      </div>
+    </section>
+    <section class="section">
+      <div class="container certificate-intro" data-reveal>
+        <div class="certificate-note">
+          <p class="section-kicker">Перед покупкой</p>
+          <h2>Документы<br>к вашему заказу.</h2>
+          <p>Добавьте название материала и производителя, если он известен. Перечень и актуальность документов уточняются для выбранной продукции.</p>
+          <button class="button button--light" type="button" data-cart-note="Нужны документы на выбранные материалы.">Добавить к заказу</button>
+        </div>
+        <div class="legal-card">
+          <h3>По направлениям</h3>
+          <ul class="document-list">
+            <li><div><strong>Пиломатериалы и изделия из древесины</strong><span>Сопроводительные документы на продукцию</span></div><span class="status">Уточняются</span></li>
+            <li><div><strong>Фанера и листовые материалы</strong><span>Декларации и паспорта продукции</span></div><span class="status">Уточняются</span></li>
+            <li><div><strong>Сухие смеси и отделочные материалы</strong><span>Документы конкретного производителя</span></div><span class="status">Уточняются</span></li>
+            <li><div><strong>Металл и инженерные системы</strong><span>Документы на выбранные позиции</span></div><span class="status">Уточняются</span></li>
+          </ul>
+          <p class="form-note">Файлы документов на сайте не размещены. Наличие нужного документа уточните перед покупкой.</p>
+        </div>
+      </div>
+    </section>
+    <section class="section">
+      <div class="container about-split" data-reveal>
+        <div><p class="section-kicker">Что указать</p><h2 class="section-title">Чем точнее запрос,<br>тем проще подбор.</h2></div>
+        <div class="about-copy"><p>Запишите название материала, марку или производителя и характеристики. Если документ нужен к уже полученному товару, добавьте сведения о партии с упаковки.</p><a class="text-link" href="catalog.html">Выбрать материалы →</a></div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <a class="brand" href="index.html" aria-label="Лидер Юг — главная"><svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true"><path d="M3 28 17 9l8 11-6 8-3-5-7 10Z M22 3l16 22-6 8L17 12Z" fill="currentColor"/></svg><span class="brand-name">ЛИДЕР ЮГ</span></a>
+        <p class="footer-copy">Строительные материалы<br>для реальных проектов.</p>
+        <div class="footer-links"><a href="catalog.html">Каталог</a><a href="about.html">О компании</a><a href="certificates.html">Документы</a><a href="index.html#process">Как заказать</a></div>
+      </div>
+      <div class="footer-bottom"><span>© 2026 «Лидер Юг»</span><span>Наличие и стоимость уточняются при заказе.</span><a href="about.html#details">Реквизиты</a></div>
+    </div>
+  </footer>
+  <div class="cart-toast" role="status" aria-live="polite" hidden><span data-cart-toast></span><a href="cart.html">В корзину</a></div>
+</body>
+</html>

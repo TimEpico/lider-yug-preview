@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Каталог стройматериалов — Лидер Юг</title>
+  <meta name="description" content="Доска, брус, липа, фанера, сухие смеси, металл, крепёж, сантехника, инструмент, краски, щебень и строительные леса. Соберите корзину для вашего проекта.">
+  <link rel="icon" href="assets/favicon.svg">
+  <link rel="stylesheet" href="styles.css">
+  <script src="cart-model.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#content">К содержанию</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Лидер Юг — на главную">
+        <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true"><path d="M3 28 17 9l8 11-6 8-3-5-7 10Z M22 3l16 22-6 8L17 12Z" fill="currentColor"/></svg>
+        <span class="brand-name">ЛИДЕР ЮГ<span class="brand-note">Строительные материалы</span></span>
+      </a>
+      <nav class="main-nav" id="main-nav" aria-label="Основная навигация"><a href="catalog.html" aria-current="page">Каталог</a><a href="about.html">О компании</a><a href="index.html#process">Как заказать</a><a class="mobile-list-link" href="cart.html">Корзина <span data-cart-count>0</span></a></nav>
+      <a class="header-cta header-cart" href="cart.html" aria-label="Корзина"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h2l2.5 11h11l2-8H6M9 20h.01M18 20h.01"/><circle cx="9" cy="20" r="1"/><circle cx="18" cy="20" r="1"/></svg><span class="cart-link-label">Корзина</span><span class="cart-badge" data-cart-count>0</span></a>
+      <button class="menu-toggle" type="button" aria-label="Открыть меню" aria-controls="main-nav" aria-expanded="false"><span></span><span></span></button>
+    </div>
+  </header>
+  <main id="content">
+    <section class="page-hero">
+      <div class="container page-hero-grid" data-reveal>
+        <div><p class="section-kicker">Каталог материалов</p><h1>Всё начинается<br>с правильного выбора.</h1></div>
+        <p>От первой доски до последнего штриха. Добавьте материалы в корзину, добавьте размеры и количество. Наличие и стоимость уточняются при заказе.</p>
+      </div>
+    </section>
+    <div class="catalog-tools">
+      <div class="container">
+        <div class="field"><label for="catalog-search">Найти материалы</label><input class="catalog-search" id="catalog-search" type="search" placeholder="Например, фанера или щебень" autocomplete="off"></div>
+        <div class="catalog-filter" role="group" aria-label="Фильтр каталога">
+          <button class="filter-button is-active" type="button" data-filter="all" aria-pressed="true">Все</button>
+          <button class="filter-button" type="button" data-filter="wood" aria-pressed="false">Дерево</button>
+          <button class="filter-button" type="button" data-filter="rough" aria-pressed="false">Черновые материалы</button>
+          <button class="filter-button" type="button" data-filter="engineering" aria-pressed="false">Инженерные системы</button>
+          <button class="filter-button" type="button" data-filter="finish" aria-pressed="false">Отделка и инструмент</button>
+        </div>
+        <p id="catalog-count" role="status" aria-live="polite">Направлений: 11</p>
+      </div>
+    </div>
+    <section class="section" aria-label="Направления каталога">
+      <div class="container">
+        <div class="catalog-grid">
+        <article class="catalog-card" data-category="wood" id="timber">
+          <img src="assets/images/catalog-timber.jpg" alt="Иллюстрация аккуратно сложенных досок и бруса" loading="lazy">
+          <div class="catalog-card-body"><small>Дерево</small><h2>Доска и брус</h2><p>Для каркаса, кровли и настила. Сечение, длину и количество укажите в корзине.</p><button class="text-link" type="button" data-add-to-cart="timber">В корзину</button></div>
+        </article>
+        <article class="catalog-card" data-category="wood" id="lipa">
+          <img src="assets/images/catalog-lipa.jpg" alt="Иллюстрация отделки из липы и вагонки" loading="lazy">
+          <div class="catalog-card-body"><small>Дерево</small><h2>Липа и вагонка</h2><p>Дерево для внутренней отделки и банных помещений. Профиль, сорт и размеры уточняются.</p><button class="text-link" type="button" data-add-to-cart="lipa">В корзину</button></div>
+        </article>
+        <article class="catalog-card" data-category="wood" id="sheets">
+          <img src="assets/images/catalog-plywood.jpg" alt="Иллюстрация стопок берёзовой фанеры" loading="lazy">
+          <div class="catalog-card-body"><small>Дерево</small><h2>Фанера и листовые материалы</h2><p>Для строительства и отделки. Укажите толщину, формат листа и нужное количество.</p><button class="text-link" type="button" data-add-to-cart="sheets">В корзину</button></div>
+        </article>
+        <article class="catalog-card" data-category="rough" id="mixes">
+          <div class="material-placeholder" role="img" aria-label="Заглушка: Сухие смеси"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4h10l-1 4 3 12H5L8 8ZM8 8h8M9 13h6M10 16h4"/></svg><span>Сухие смеси</span><small>Изображение готовится</small></div>
+          <div class="catalog-card-body"><small>Черновые материалы</small><h2>Сухие смеси</h2><p>Составы для кладочных, штукатурных и монтажных работ. Подбор — по вашей задаче.</p><button class="text-link" type="button" data-add-to-cart="mixes">В корзину</button></div>
+        </article>
+        <article class="catalog-card" data-category="rough" id="metal">
+          <div class="material-placeholder" role="img" aria-label="Заглушка: Металл и сетка"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19V7l6-3v12Zm6-3 6 3V7l-6-3M16 7l4-3v12l-4 4"/></svg><span>Металл и сетка</span><small>Изображение готовится</small></div>
+          <div class="catalog-card-body"><small>Черновые материалы</small><h2>Металл и сетка</h2><p>Профиль, труба и сетка. Добавьте размеры и объём, чтобы уточнить подходящие позиции.</p><button class="text-link" type="button" data-add-to-cart="metal">В корзину</button></div>
+        </article>
+        <article class="catalog-card" data-category="rough" id="fasteners">
+          <div class="material-placeholder" role="img" aria-label="Заглушка: Крепёж и кладочные материалы"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m7 3 4 4-4 4-4-4ZM9 9l11 11m-8-9-2 2m5 0-2 2m5 0-2 2"/></svg><span>Крепёж и кладочные материалы</span><small>Изображение готовится</small></div>
+          <div class="catalog-card-body"><small>Черновые материалы</small><h2>Крепёж и кладочные материалы</h2><p>Метизы, крепёж, кирпич и материалы для общестроительных работ. Наличие уточняется.</p><button class="text-link" type="button" data-add-to-cart="fasteners">В корзину</button></div>
+        </article>
+        <article class="catalog-card" data-category="engineering" id="plumbing">
+          <div class="material-placeholder" role="img" aria-label="Заглушка: Сантехника"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h7v8h9v7H8a4 4 0 0 1-4-4ZM3 4h9M20 11v9"/></svg><span>Сантехника</span><small>Изображение готовится</small></div>
+          <div class="catalog-card-body"><small>Инженерные системы</small><h2>Сантехника</h2><p>Трубы, фитинги, арматура и комплектующие. Укажите назначение, материал и диаметр.</p><button class="text-link" type="button" data-add-to-cart="plumbing">В корзину</button></div>
+        </article>
+        <article class="catalog-card" data-category="finish" id="tools">
+          <div class="material-placeholder" role="img" aria-label="Заглушка: Инструмент"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m14 4 3 3 4-1-1 5-4 2L6 22l-4-4 10-10 1-4ZM5 18l1 1"/></svg><span>Инструмент</span><small>Изображение готовится</small></div>
+          <div class="catalog-card-body"><small>Отделка и инструмент</small><h2>Инструмент</h2><p>Ручной инструмент, расходники, оснастка и инвентарь для строительных работ.</p><button class="text-link" type="button" data-add-to-cart="tools">В корзину</button></div>
+        </article>
+        <article class="catalog-card" data-category="finish" id="finishing">
+          <div class="material-placeholder" role="img" aria-label="Заглушка: Краски и сопутствующие материалы"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 8h12v12H6ZM6 9V6a6 6 0 0 1 12 0v3M5 8h14M9 14h6"/></svg><span>Краски и сопутствующие материалы</span><small>Изображение готовится</small></div>
+          <div class="catalog-card-body"><small>Отделка и инструмент</small><h2>Краски и сопутствующие материалы</h2><p>Краски, герметики, грунты и расходники. Укажите тип поверхности и объём работ.</p><button class="text-link" type="button" data-add-to-cart="finishing">В корзину</button></div>
+        </article>
+        <article class="catalog-card" data-category="rough" id="aggregates">
+          <div class="material-placeholder" role="img" aria-label="Заглушка: Щебень"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m2 17 4-7 5 1 2 7-7 3Zm11 1 2-5 5 1 2 6-8 1ZM8 9l2-6 7 1 2 7"/></svg><span>Щебень</span><small>Изображение готовится</small></div>
+          <div class="catalog-card-body"><small>Черновые материалы</small><h2>Щебень</h2><p>Для строительных работ и подготовки основания. Наличие, фракции и объём уточняются.</p><button class="text-link" type="button" data-add-to-cart="aggregates">В корзину</button></div>
+        </article>
+        <article class="catalog-card" data-category="rough" id="scaffolding">
+          <div class="material-placeholder" role="img" aria-label="Заглушка: Строительные леса"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 2v20M19 2v20M3 6h18M3 17h18M5 6l14 11M19 6 5 17M3 22h4m10 0h4"/></svg><span>Строительные леса</span><small>Изображение готовится</small></div>
+          <div class="catalog-card-body"><small>Черновые материалы</small><h2>Строительные леса</h2><p>Для работ на высоте. Наличие и комплект уточняются под высоту и размеры участка.</p><button class="text-link" type="button" data-add-to-cart="scaffolding">В корзину</button></div>
+        </article>
+        </div>
+        <p id="catalog-empty" hidden>Ничего не найдено. Измените запрос или выберите другую группу материалов.</p>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <a class="brand" href="index.html" aria-label="Лидер Юг — главная"><svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true"><path d="M3 28 17 9l8 11-6 8-3-5-7 10Z M22 3l16 22-6 8L17 12Z" fill="currentColor"/></svg><span class="brand-name">ЛИДЕР ЮГ</span></a>
+        <p class="footer-copy">Строительные материалы<br>для реальных проектов.</p>
+        <div class="footer-links"><a href="catalog.html">Каталог</a><a href="about.html">О компании</a><a href="certificates.html">Документы</a><a href="index.html#process">Как заказать</a></div>
+      </div>
+      <div class="footer-bottom"><span>© 2026 «Лидер Юг»</span><span>Наличие и стоимость уточняются при заказе.</span><a href="about.html#details">Реквизиты</a></div>
+    </div>
+  </footer>
+  <div class="cart-toast" role="status" aria-live="polite" hidden><span data-cart-toast></span><a href="cart.html">В корзину</a></div>
+</body>
+</html>
