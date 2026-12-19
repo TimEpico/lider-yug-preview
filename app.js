@@ -88,7 +88,7 @@ function renderCart() {
       image.width = 1536; image.height = 1024;
       picture.append(image);
     } else {
-      picture.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 7 9-4 9 4-9 4Zm0 5 9 4 9-4M3 17l9 4 9-4"/></svg><span>Фото скоро</span>';
+      picture.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 7 9-4 9 4-9 4Zm0 5 9 4 9-4M3 17l9 4 9-4"/></svg><span>Нет фото</span>';
     }
     const quantity = row.querySelector(`#quantity-${item.id}`);
     const unit = row.querySelector('select');
@@ -106,8 +106,8 @@ function renderCart() {
     const validateQuantity = () => {
       const valid = LiderCart.validQuantity(quantity.value, unit.value);
       const message = valid ? '' : LiderCart.units.indexOf(unit.value) < 5
-        ? 'Введите целое количество от 1 до 9999.'
-        : 'Введите количество от 0,001 до 9999, до трёх знаков после запятой.';
+        ? 'Введите целое число от 1 до 9999.'
+        : 'Введите число от 0,001 до 9999. После запятой можно указать до трёх цифр.';
       quantity.setCustomValidity(message);
       quantity.setAttribute('aria-invalid', String(!valid));
       error.textContent = message; error.hidden = valid;
@@ -161,7 +161,7 @@ document.querySelectorAll('[data-add-to-cart]').forEach(button => button.addEven
 document.querySelectorAll('[data-cart-note]').forEach(button => button.addEventListener('click', () => {
   const note = button.dataset.cartNote;
   if (!cart.notes.includes(note)) {
-    if (cart.notes.length + note.length + 1 > 10000) return showCartToast('Комментарий заполнен. Освободите место в корзине.');
+    if (cart.notes.length + note.length + 1 > 10000) return showCartToast('Сократите комментарий, чтобы добавить запрос документов.');
     cart.notes = [cart.notes.trim(), note].filter(Boolean).join('\n');
     saveCart();
   }
@@ -242,7 +242,7 @@ function filterCatalog() {
     button.setAttribute('aria-pressed', String(active));
   });
   const countLabel = document.querySelector('#catalog-count');
-  if (countLabel) countLabel.textContent = `Направлений: ${count} из ${catalogCards.length}`;
+  if (countLabel) countLabel.textContent = `Категорий: ${count} из ${catalogCards.length}`;
   const empty = document.querySelector('#catalog-empty');
   if (empty) empty.hidden = count > 0;
 }

@@ -73,7 +73,7 @@
     });
     return ['ЛИДЕР ЮГ — КОРЗИНА', lines.join('\n\n') || 'В корзине пока нет материалов.',
       ...(notes.trim() ? [`Комментарий к заказу:\n${notes.trim()}`] : []),
-      'Наличие, характеристики и стоимость уточняются перед заказом.'].join('\n\n') + '\n';
+      'Подскажите, пожалуйста, что есть в наличии и сколько будет стоить заказ.'].join('\n\n') + '\n';
   }
 
   const api = Object.freeze({ products, units, validQuantity, readCart, addItem, exportText });
