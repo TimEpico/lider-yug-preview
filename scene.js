@@ -74,7 +74,7 @@ function start(){
   pieces.forEach(([mesh,x,y,size,mx,my,angle],i)=>{
    const u=small?mx:x,v=small?my:y
    const scale=small?Math.min(.57,camera.aspect*.97):Math.min(1,camera.aspect*.76)
-   mesh.scale.setScalar(i===0?size:size*scale*height/6.5)
+   mesh.scale.setScalar(i===0?size:size*1.1*scale*height/6.5)
    mesh.position.set((u-.5)*height*camera.aspect,(.5-v+.009*Math.sin(t+i)+burst*.012)*height,0)
    mesh.rotation.set((i===1?.49:.32)+.12*Math.sin(t+i),.34*Math.sin(t*.65+i)+burst*.46,angle+.14*Math.cos(t+i)+burst*.25,'ZXY')
   })
